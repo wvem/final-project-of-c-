@@ -1,0 +1,9 @@
+﻿  mainMenumanage.cpp
+  student.cpp
+  supermanager.cpp
+  supermanager.h
+  teacher.cpp
+  学生管理系统.cpp
+  正在生成代码...
+c++final project\x64\Debug\supermanager.obj : warning LNK4042: 对象被多次指定；已忽略多余的指定
+  c++final project.vcxproj -> D:\c++文件\c++final project\x64\Debug\c++final project.exe
