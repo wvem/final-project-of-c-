@@ -8,7 +8,7 @@
 - 放置在 `code of the asignment experiment` 文件夹下
 
 ### 平时实验转化到终项目的内容
-- 放置在 `code from the asignment experiment` 文件夹下
+- 放置在 `code from the asignment experiment` 文件下
 
 ## 二、功能清单
 
